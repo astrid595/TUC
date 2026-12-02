@@ -2,192 +2,337 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Arizonia&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css">
     <script src="https://kit.fontawesome.com/ab9e640b9f.js" crossorigin="anonymous"></script>
+    <title>Home | Trazando un Camino</title>
     <link rel="stylesheet" href="style/styleHome.css">
-    <title>Trazando Un Camino</title>
-    <link rel="icon" href="media/logo.png" type="image/icon type">
 </head>
 <body>
 
-  <div class="fixed-bar">
-    <nav class="navbar navbar-expand-lg navbar-light">
-      <div class="container">
-          <a href="https://www.trazandouncamino.com">
-            <img src="media/name.JPG" alt="TUC-logo-name" loading="lazy" class="logo d-none d-md-block">
-            <img src="media/logo.png" alt="TUC-logo" loading="lazy"class="logo d-block d-md-none">
-          </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse navbar-align " id="navbarNavDropdown">
-          
-            <ul class="navbar-nav">
-              <li class="nav-item">
-                <a class="nav-link active" href="/">Inicio</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="australia.html">Australia</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link " href="blog.html">Blog</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link " href="https://open.spotify.com/show/21eguq9j9ihajmRmVfHLV2" target="_blank">Podcast</a>
-              </li>
+    <!-- =========================
+         HEADER / NAVEGACIÓN
+    ========================== -->
 
-              <li class="nav-item">
-                <a class="nav-link" href="posts-blog/aboutme.html">Sobre mí</a>
-              </li>
-              <hr class="d-md-none text-black-50">
-            </ul>
-          
-        </div>
-      </div>
-    </nav>
-  </div>
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container editorial-container">
 
-    <div class="top-body">
-      <div class="box">
-        <h1>Trazando Un Camino</h1>
-        <h2><em>Todos tenemos algo por contar</em></h2>
-      </div>
-    </div>
+                <!-- Logo -->
+                <a class="navbar-brand site-logo" href="index.html" aria-label="Trazando un Camino, inicio"  >
+                    <img class="logo-desktop" src="media/name.JPG" alt="Trazando un Camino" >
+                    <img class="logo-mobile" src="media/logo.png" alt="">
+                </a>
+
+                <!-- Botón del menú móvil -->
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#siteNavigation"
+                    aria-controls="siteNavigation"
+                    aria-expanded="false"
+                    aria-label="Abrir menú de navegación"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Enlaces de navegación -->
+                <div class="collapse navbar-collapse" id="siteNavigation">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html"> Inicio </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="australia.html"> Australia </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html"> Blog </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="https://open.spotify.com/show/21eguq9j9ihajmRmVfHLV2" target="_blank" rel="noopener noreferrer" > Podcast </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="posts-blog/aboutme.html"> Sobre mí </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
 
 <main>
 
-    <section class="main-desc">
-      <div class="text-center">
-          <h2>¿Qué es Trazando Un Camino?</h2>
-        </div>
-      </br>
-        <div class="cta-sec">
-          <p> <em>Trazando Un Camino</em> es ese espacio creado para compartir historias reales de cambio, viajes, decisiones que transforman y conexiones humanas.</p>
-          <p>Cónoce lo que he descubierto y te invito a que compartas qué experiencias has vivido.</p>
-            <a class="btn-cta" href="blog.html">Leer historias</a>
-            <a class="btn-cta" href="https://open.spotify.com/show/21eguq9j9ihajmRmVfHLV2" target="_blank">Escuchar podcast</a>
-       
-        </div>
-  </section>
+    <!-- HERO / PORTADA -->
+    <section class="home-hero">
+        <div class="home-hero-inner">
+            <div class="hero-copy">
+            <span class="eyebrow">HISTORIAS · LUGARES · PERSONAS</span>
+            <h1>Todos tenemos algo <em>por contar.</em></h1>
+            <p class="hero-intro">
+                Historias de cambios, lugares que nos transforman y caminos
+                que nunca imaginamos recorrer.
+            </p>
+            <div class="hero-actions">
+                <a class="btn-tuc btn-primary-tuc" href="blog.html">
+                Explorar historias <span aria-hidden="true">↗</span>
+                </a>
+                <a class="btn-tuc btn-outline-tuc" href="australia.html">
+                Explora este camino
+                </a>
+            </div>
+            <p class="hero-note">Porque no hay una sola forma de vivir.</p>
+            </div>
 
-  <section class="primary">
-    <div class="grid grid-2-columns pt-8">
-      <div class="about-me">
-        <img src="media/me.jpg" alt="AstridFront" loading="lazy" class="front-pic">
-      </div>
-      <div class="about-me-desc">
-        <h2>¿Quién soy?</h2>
-        <br>
-        <p>Soy Astrid. Un día dejé una vida estable para seguir algo que no sabía explicar: la necesidad de moverme, reinventarme y encontrar nuevas formas de vivir. </p>
-        <p>Este espacio nació de esa inquietud y de mi curiosidad por las personas, los lugares y las decisiones que van dando forma a nuestras vidas.</p>
-        <div class="btn-home-sec mt-4">
-          <a href="posts-blog/aboutme.html" class="btn btn-card-home" target="_blank">Conoce mi historia</a>
+            <div class="hero-visual">
+            <img src="media/bg2.jpg"
+                alt="Astrid, creadora de Trazando un Camino">
+            <span class="hero-sticker">La vida pasa<br>fuera del mapa ✳</span>
+            </div>
         </div>
-      </div>
+        <div class="hero-bottom-line">
+            <span>Un espacio para mirar la vida desde otras perspectivas.</span>
+            <span class="hero-scroll">SIGUE EXPLORANDO ↓</span>
+        </div>
+    </section>
 
+  <!-- INTRODUCCIÓN -->
+  <section class="intro-section section-wrap">
+    <div class="intro-heading">
+      <span class="eyebrow">HOLA, QUÉ BUENO QUE ESTÉS AQUÍ</span>
+      <h2>La vida no viene con mapa.<br>
+        <em>Y quizá ahí está lo interesante.</em>
+      </h2>
+    </div>
+    <div class="intro-copy">
+      <p>
+        Trazando un Camino es un espacio editorial independiente para
+        compartir historias reales de cambio, viajes, decisiones
+        inesperadas y conexiones humanas.
+      </p>
+      <p>
+        No tenemos todas las respuestas. Pero sí historias, preguntas
+        y experiencias que quizá te acompañen en tu propio camino.
+      </p>
+      <a class="text-link" href="blog.html">
+        Conoce las historias <span aria-hidden="true">→</span>
+      </a>
     </div>
   </section>
 
-
-  <section class="australia-section">
-     <div class="australia-intro"> 
-        <div class="australia-story"> 
-          <p class="section-label">AUSTRALIA 🐨</p> 
-          
-          <p> Este país ha sido muchas cosas para mí: un sueño, una segunda casa y una aventura de la que sigo aprendiendo. </p>
-          <p> Por eso quiero compartir lo que he aprendido para ayudarte a construir tu propia experiencia aquí. </p>
-         </div> 
-         <div class="australia-next"> 
-           <h3>¿Cómo quieres vivir tu experiencia Australiana?</h3>
-            <a href="https://forms.gle/yq4quVszmcc1GLpP7" class="btn-cta" target="_blank" > Descubre tu próximo paso </a> 
-          </div> 
-      </div> 
-  </section>
-
-  <section class="grid grid-2-columns podsec-home">
-    <div class="about-podcast">
-      <a href="https://open.spotify.com/show/21eguq9j9ihajmRmVfHLV2"> <img src="media/trazando-pod3.png" alt="trazando-pod" loading="lazy" class="trazando-pod" target="_blank"> </a>
-      
-      
-      <p>Este es el espacio donde podrás escuchar más de las experiencias que he tenido con las personas que me he cruzado en el camino y las reflexiones que me ha dejado este proyecto de vida.</p>
-      <div class="epi-sec">
-        <a class="btn-epi" href="https://open.spotify.com/episode/19V6R9Jmx62fLigNB0IyLq" target="_blank">Episodio más reciente</a>
+  <!-- SOBRE ASTRID -->
+  <section class="about-section">
+    <div class="about-inner section-wrap">
+      <div class="about-photo">
+        <img src="media/me.jpg"
+             alt="Astrid, detrás de Trazando un Camino"
+             loading="lazy">
+        <span class="photo-note">Un camino en construcción ✳</span>
       </div>
-
-    </div>
-    <div class="about-podcast-pic">
-      <img src="media/pod-pic.png" alt="podcast" loading="lazy" class="pod-pic">
+      <div class="about-copy">
+        <span class="eyebrow">DETRÁS DE TUC</span>
+        <h2>Hola, soy Astrid. <em>Y sigo trazando mi camino.</em></h2>
+        <p>
+          Un día dejé una vida estable para seguir algo que no sabía
+          explicar: la necesidad de moverme, reinventarme y encontrar
+          nuevas formas de vivir.
+        </p>
+        <p>
+          De esa inquietud nació este proyecto y mi curiosidad por las
+          personas, los lugares y las decisiones que van dando forma
+          a nuestras vidas.
+        </p>
+        <a class="btn-tuc btn-primary-tuc"
+           href="posts-blog/aboutme.html">
+          Mi historia, un poco más de cerca ↗
+        </a>
+      </div>
     </div>
   </section>
 
-    <section class="secondary">
-  <h2 class="text-center">Desde el camino</h2>
-  <h3 class="text-center">Historias, experiencias y reflexiones</h3>
+  <!-- AUSTRALIA -->
+  <section class="australia-home">
+    <div class="australia-home-inner section-wrap">
+      <div class="australia-home-copy">
+        <span class="eyebrow">UN LUGAR QUE ME CAMBIÓ 🐨</span>
+        <h2>Australia: una aventura, mil preguntas y un nuevo camino.</h2>
+        <p>
+          Llegar a un país nuevo fue el comienzo de una aventura,
+          pero también de muchos descubrimientos sobre mí, sobre la vida
+          y sobre las distintas formas de construir nuestro propio camino.
+        </p>
+        <p>
+          En este espacio comparto historias, reflexiones y herramientas
+          que nacen de esa experiencia y que pueden acompañarte en cualquier
+          nuevo comienzo, estés donde estés.
+        </p>
+        <a class="btn-tuc btn-primary-tuc" href="australia.html">
+          Explora este camino ↗
+        </a>
+      </div>
 
-  <div class="grid-secondary grid-3-columns">
-    <div class="card-secondary">
-        <div class="mt-4 mb-4">
-        <img src="media/cairns.jpg" alt="cairns-botanic" loading="lazy" class="img-blog">
-        
-        </div>
-        <div class="card-body text-center">
-            <h4 class="text-center mb-3">Esto es <em>Trazando Un Camino</em></h4>
-            <p>Todo proyecto empieza en algún lugary muchas veces no tenemos claro cómo o dónde empezar, solo sabes que quieres empezar.</p>
-        </div>
-        <div>
-            <a href="/posts-blog/estoestuc.html" class="btn btn-card" target="_blank">Leer</a>
-        </div>
+      <div class="australia-home-visual">
+        <img src="media/bridge.jpg"
+             alt="El Harbour Bridge de Sídney"
+             loading="lazy">
+        <p>Un lugar nuevo también puede abrirte nuevos caminos.</p>
+      </div>
     </div>
+  </section>
 
-    <div class="card-secondary">
-      <div class="mt-4 mb-4">
-      <img src="media/bridge.jpg" alt="sydney-bridge" loading="lazy" class="img-blog">
-      </div>
-      <div class="card-body text-center">
-          <h4 class="text-center mb-4">¿Por qué Australia?</h4>
-          <p>Un sueño lejano que tomó forma y se convirtió en un nuevo camino.</p>
-          <p>¿Qué tanto sabía de este país que me hizo dejar todo e ir en busca de otros sueños?<p>
-      </div>
+  <!-- SELECCIÓN EDITORIAL -->
+  <section class="stories-section section-wrap">
+    <div class="section-heading">
       <div>
-          <a href="posts-blog/australia.html" class="btn btn-card" target="_blank">Leer</a>
+        <span class="eyebrow">UN POCO DE TODO, UN POCO DE VIDA</span>
+        <h2>Historias para llevarte por otros caminos.</h2>
       </div>
-  </div>
+      <a class="text-link stories-all-link" href="blog.html">
+        Explorar el blog →
+      </a>
+    </div>
 
-  <div class="card-secondary">
-    <div class="mt-4 mb-4">
-    <img src="media/podcast.jpg" alt="pod-intro" loading="lazy" class="img-blog"> 
-    </div>
-    <div class="card-body text-center">
-        <h4 class="text-center mb-3">Nace un Podcast</h4>
-        <p>Cómo empezó un proyecto que nació del deseo de conversar desde el alma, escuchar lo que otros nos puedan compartir y aprender a escuchar mi propia voz.</p>
-    </div>
-    <div>
-        <a href="posts-blog/nacepodcast.html" class="btn btn-card" target="_blank">Leer</a>
-    </div>
-  </div>
-  </div>
+    <div class="stories-grid">
 
+      <article class="story-card">
+        <a class="story-image" href="posts-blog/estoestuc.html"
+           aria-label="Leer la historia de Trazando un Camino">
+          <img src="media/cairns.jpg"
+               alt="Paisaje de Cairns"
+               loading="lazy">
+        </a>
+        <div class="story-content">
+          <span class="story-category">EL COMIENZO</span>
+          <h3>Todo empieza en alguna parte.</h3>
+          <p>
+            A veces no sabemos cómo empezar. Solo sabemos que algo
+            dentro de nosotros nos pide hacerlo.
+          </p>
+          <a class="text-link" href="posts-blog/estoestuc.html">
+            Leer historia →
+          </a>
+        </div>
+      </article>
+
+      <article class="story-card">
+        <a class="story-image" href="posts-blog/australia.html"
+           aria-label="Leer la historia de por qué Australia">
+          <img src="media/bridge.jpg"
+               alt="Sídney y su emblemático puente"
+               loading="lazy">
+        </a>
+        <div class="story-content">
+          <span class="story-category">LUGARES QUE NOS MUEVEN</span>
+          <h3>¿Por qué Australia?</h3>
+          <p>
+            Un sueño lejano que tomó forma y se convirtió en un
+            nuevo camino. ¿Qué me llevó hasta aquí?
+          </p>
+          <a class="text-link" href="posts-blog/australia.html">
+            Leer historia →
+          </a>
+        </div>
+      </article>
+
+      <article class="story-card">
+        <a class="story-image" href="posts-blog/nacepodcast.html"
+           aria-label="Leer cómo nació el podcast">
+          <img src="media/podcast.jpg"
+               alt="El comienzo del podcast Trazando un Camino"
+               loading="lazy">
+        </a>
+        <div class="story-content">
+          <span class="story-category">CONVERSACIONES</span>
+          <h3>Una idea, un micrófono y muchas preguntas.</h3>
+          <p>
+            Cómo nació un proyecto para escuchar a otras personas,
+            aprender de sus historias y encontrar mi propia voz.
+          </p>
+          <a class="text-link" href="posts-blog/nacepodcast.html">
+            Leer historia →
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- PODCAST -->
+  <section class="podcast-home">
+    <div class="podcast-home-inner section-wrap">
+      <div class="podcast-art">
+        <img src="media/trazando-pod3.png"
+             alt="Trazando un Camino, el podcast"
+             loading="lazy">
+      </div>
+
+      <div class="podcast-copy">
+        <span class="eyebrow">PARA ESCUCHAR SIN PRISA 🎧</span>
+        <h2>Hay historias que merecen una buena conversación.</h2>
+        <p>
+          Encuentros, experiencias y reflexiones sobre las personas
+          que nos cruzamos en el camino y todo lo que aprendemos de ellas.
+        </p>
+        <a class="btn-tuc btn-primary-tuc"
+           href="https://open.spotify.com/show/21eguq9j9ihajmRmVfHLV2"
+           target="_blank" rel="noopener noreferrer">
+          Escuchar el podcast ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CIERRE -->
+  <section class="closing-section">
+    <span class="eyebrow">ANTES DE IRTE...</span>
+    <h2>¿Y tú, por dónde vas?</h2>
+    <p>
+      Quizá tu próximo paso empiece con una historia,
+      una pregunta o una conversación.
+    </p>
+    <a class="btn-tuc btn-primary-tuc" href="blog.html">
+      Sigue explorando ↗
+    </a>
   </section>
 
 </main>
 
+    <!-- =========================
+         FOOTER
+    ========================== -->
 
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="footer-brand" href="index.html"> Trazando un Camino </a>
 
-  <div class="bottom-sec">
-    <div class="social-home">
-          <a href="https://www.instagram.com/trazandouncamino/"><i class="fab fa-instagram"></i></a>
-          <a href="https://open.spotify.com/show/21eguq9j9ihajmRmVfHLV2"><i class="fab fa-spotify"></i></a>
-          <a href="contacto.html"><i class="far fa-envelope"></i></a>
-    </div>
-  </div>
+            <p class="footer-tagline"> Todos tenemos algo por contar.</p>
 
-  <div class="copyr-home">
-      <p>© 2026 Trazando un camino | Todos los derechos reservados.</p>
-  </div>
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/trazandouncamino/" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-instagram" aria-hidden="true"></i>
+                </a>
+
+                <a href="https://open.spotify.com/show/21eguq9j9ihajmRmVfHLV2" aria-label="Spotify" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-spotify" aria-hidden="true"></i>
+                </a>
+
+                <a href="contacto.html" aria-label="Correo electrónico">
+                    <i class="far fa-envelope" aria-hidden="true"></i>
+                </a>
+            </div>
+
+            <div class="footer-copy">
+                © 2026 Trazando un Camino | Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
-
 </html>

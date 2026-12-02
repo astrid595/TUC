@@ -1,667 +1,1086 @@
+
+/* ========================================
+   TUC — HOME PAGE
+   Editorial, warm & playful
+======================================== */
+
 :root {
     --branding-color: #ff7561;
-    --primary-color: hsla(8, 100%, 69%, 0.129);
-    --secondary-color: hsla(32, 88%, 68%, 0.267);
-    --background-color: rgba(255, 255, 255, 0.2);
-    --text-color: rgb(107, 103, 103);
+    --primary-color: #fff8f4;
+    --secondary-color: #fff0e6;
+    --background-color: #ffffff;
+    --text-color: #6b6767;
+    --heading-color: #383331;
+    --line-color: #eaded7;
+
+    --font-heading: "Playfair Display", Georgia, serif;
+    --font-body: "Poppins", Arial, sans-serif;
+
+    --content-width: 1160px;
+    --section-space: 100px;
+    --radius-card: 18px;
 }
 
+/* ========================================
+   GENERAL
+======================================== */
 
-
-.fixed-bar {
-    font-size: 15px;
-    padding-left: 20%;
+* {
+    box-sizing: border-box;
 }
 
-.logo {
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--heading-color);
+    font-family: var(--font-heading);
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
+h1 em,
+h2 em {
+    color: var(--branding-color);
+    font-weight: 500;
+}
+
+a {
+    color: inherit;
+}
+
+.section-wrap {
+    width: min(var(--content-width), 88%);
+    margin-inline: auto;
+}
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: #cf6553;
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    line-height: 1.6;
+    text-transform: uppercase;
+}
+
+/* ========================================
+   NAVBAR
+======================================== */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    background: #ffffff;
+    border-bottom: 1px solid #f0ded8;
+}
+
+.site-header .navbar {
+    min-height: 82px;
+    padding: 14px 0;
+}
+
+.editorial-container {
+    width: min(var(--content-width), 92%);
+    max-width: var(--content-width);
+    margin-inline: auto;
+}
+
+.site-logo {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    margin-right: 28px;
+    padding: 0;
+}
+
+.site-logo img {
+    width: auto;
+    object-fit: contain;
+}
+
+.site-logo .logo-desktop {
+    display: block;
+    max-width: 120px;
+    max-height: 52px;
+}
+
+.site-logo .logo-mobile {
+    display: none;
+    max-width: 45px;
     max-height: 40px;
 }
 
-
-.navbar-align {
-    text-align: right;
-    padding-left: 50%;
+.site-header .navbar-collapse {
+    justify-content: flex-end;
 }
 
-.active {
-    color: var(--branding-color) !important;
+.site-header .navbar-nav {
+    align-items: center;
+    gap: 22px;
 }
 
-
-/* =========================
-   HERO SECTION
-========================= */
-
-.top-body {
-    padding: 100px 20px;
-    background-image: linear-gradient(
-        rgba(0, 0, 0, 0.7),
-        rgba(0, 0, 0, 0.7)
-      ),url(bg2.jpg);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    text-align: center;
-    color: white;
+.site-header .nav-link {
+    position: relative;
+    padding: 8px 0;
+    color: var(--heading-color);
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 0.4px;
+    transition: color 0.2s ease;
 }
 
-.box {
-    color: white;
-
+.site-header .nav-link:hover,
+.site-header .nav-link:focus,
+.site-header .nav-link.active {
+    color: #d95746;
 }
 
-.box h1 {
-    font-size: 80px;
+.site-header .nav-link.active::after {
+    position: absolute;
+    right: 0;
+    bottom: 2px;
+    left: 0;
+    height: 1px;
+    background: var(--branding-color);
+    content: "";
 }
 
-.box h2 {
-    font-size: 25px;
+.site-header .navbar-toggler {
+    padding: 7px 9px;
+    border: 1px solid #f0ded8;
+    border-radius: 6px;
+    box-shadow: none;
 }
 
-
-h3 {
-    padding: 0;
+.site-header .navbar-toggler:focus {
+    outline: 2px solid rgba(255, 117, 97, 0.35);
+    outline-offset: 2px;
 }
-
-/* =========================
-   ABOUT TUC SECTION
-========================= */
-
-.main-desc {
-    max-width: 100%;
-    margin: 0 auto;
-    padding: 3% 10%;
-} 
-
-.text-center {
-    text-align: center;
-    }
-
-
-.main-desc h2 {
-    color: var(--branding-color);
-    opacity: 1;
-    font-size: 13px;
-}
-
-.main-desc p {
-    font-size: 13px;
-    text-align: center;
-    opacity: 0.8;
-}
-
-.cta-sec {
-    text-align: center;
-}
-
-.btn-cta {
-  display:inline-block;
-  padding:12px 20px;
-  background:var(--accent);
-  color:var(--branding-color);
-  border-radius: 14px;
-  border: 2px solid var(--branding-color);
-  margin:10px;
-  text-decoration:none;
-}
-
-.btn-cta:hover {
-    background-color: var(--branding-color);
-    color: white;
-}
-
-/* =========================
-   ABOUT ME SECTION
-========================= */
-
-
-section.primary {
-    background-color: var(--secondary-color);
-    padding: 40px;
-}
-
-.grid {
-    display: grid;
-    grid-gap: 60px;
-    }
-
-.grid-2-columns {
-    grid-template-columns: 1fr 1fr;
-    }
-
-
-.about-me {
-    text-align: center;
-    padding: 2%;
-}
-
-.front-pic {
-    width: 200px;
-    border-radius: 50%;
-}
-
-.about-me-desc {
-    padding: 5%;
-}
-
-.btn-card-home {
-    display: block;
-    color: white;
-    font-weight: 700;
-    font-size: 14px;
-    line-height: 21px;
-    text-align: center;
-    letter-spacing: 3px;
-    padding: 10px 5px;
-    background-color: #ff7661a8;
-    text-decoration: none;
-    max-width: 300px;
-    border-radius: 15px;
-}
-
-.btn-card-home:hover {
-    color: white;
-    background-color: var(--branding-color);
-}
-
 
 /* ========================================
-   AUSTRALIA SECTION
+   BUTTONS & TEXT LINKS
 ======================================== */
 
-.australia-section {
-    background-color: #ffffff;
-    padding: 100px 8%;
-}
-
-.australia-intro {
-    max-width: 1100px;
-    margin: 0 auto;
-
-    display: grid;
-    grid-template-columns: 1.4fr 0.8fr;
-    gap: 80px;
+.btn-tuc {
+    display: inline-flex;
     align-items: center;
-}
-
-/* LEFT */
-
-.australia-story {
-    max-width: 650px;
-}
-
-.australia-story .section-label {
-    font-size: 20px;
-    font-weight: bold;
-    letter-spacing: 3px;
-    color: var(--branding-color);
-    margin-bottom: 18px;
-}
-
-.australia-story h2 {
-    font-size: 32px;
-    line-height: 1.3;
-    font-weight: 400;
-    letter-spacing: 0;
-    color: #272044;
-    margin: 0 0 30px;
-}
-
-.australia-story p {
-    color: var(--text-color);
-    line-height: 1.8;
-    margin-bottom: 15px;
-}
-
-
-/* RIGHT */
-
-.australia-next {
-    border-left: 1px solid #e8e3dc;
-    padding: 20px 0 20px 60px;
-}
-
-.journey-number {
-    display: block;
+    justify-content: center;
+    gap: 8px;
+    min-height: 46px;
+    padding: 12px 21px;
+    border: 1px solid var(--branding-color);
+    border-radius: 999px;
+    font-family: var(--font-body);
     font-size: 13px;
-    letter-spacing: 2px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.btn-tuc:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary-tuc {
+    background: var(--branding-color);
+    color: white;
+}
+
+.btn-primary-tuc:hover {
+    background: #e96250;
+    color: white;
+}
+
+.btn-outline-tuc {
+    background: transparent;
+    color: #b95042;
+}
+
+.btn-outline-tuc:hover {
+    background: var(--secondary-color);
+    color: var(--heading-color);
+}
+
+.text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #c95847;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.text-link:hover {
+    color: var(--heading-color);
+}
+
+/* ========================================
+   HERO / COVER
+======================================== */
+
+.home-hero {
+    overflow: hidden;
+    padding: 75px 6% 25px;
+    background: var(--primary-color);
+}
+
+.home-hero-inner {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 70px;
+    width: min(1160px, 100%);
+    margin: 0 auto;
+}
+
+.hero-copy {
+    padding: 25px 0;
+}
+
+.hero-copy h1 {
+    max-width: 620px;
+    margin-bottom: 25px;
+    font-size: clamp(42px, 5.2vw, 68px);
+    letter-spacing: -0.035em;
+    line-height: 1.08;
+}
+
+.hero-intro {
+    max-width: 500px;
+    margin-bottom: 28px;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-note {
+    margin: 25px 0 0;
+    color: #8b7770;
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-style: italic;
+}
+
+.hero-visual {
+    position: relative;
+    padding: 0 12px 15px 0;
+}
+
+.hero-visual::before {
+    position: absolute;
+    top: -20px;
+    right: -12px;
+    z-index: 0;
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    background: #f5d8c9;
+    content: "";
+}
+
+.hero-visual img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 430px;
+    border-radius: 48% 48% 18px 18px;
+    object-fit: cover;
+    object-position: center 35%;
+}
+
+.hero-sticker {
+    position: absolute;
+    right: -10px;
+    bottom: 35px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 116px;
+    height: 116px;
+    padding: 12px;
+    border-radius: 50%;
+    background: var(--branding-color);
+    color: white;
+    font-family: var(--font-heading);
+    font-size: 15px;
+    line-height: 1.35;
+    text-align: center;
+    transform: rotate(8deg);
+}
+
+.hero-bottom-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1160px;
+    margin: 45px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid var(--line-color);
+    color: #8b7770;
+    font-size: 11px;
+}
+
+.hero-scroll {
+    letter-spacing: 1.5px;
+}
+
+/* ========================================
+   INTRODUCTION
+======================================== */
+
+.intro-section {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    gap: 90px;
+    align-items: center;
+    padding-top: var(--section-space);
+    padding-bottom: var(--section-space);
+}
+
+.intro-heading h2 {
+    max-width: 600px;
+    margin: 0;
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.3;
+}
+
+.intro-copy p {
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.intro-copy .text-link {
+    margin-top: 5px;
+}
+
+/* ========================================
+   ABOUT ASTRID
+======================================== */
+
+.about-section {
+    padding: 80px 0;
+    background: var(--secondary-color);
+}
+
+.about-inner {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+    gap: 95px;
+}
+
+.about-photo {
+    position: relative;
+    max-width: 390px;
+    margin: 0 auto;
+}
+
+.about-photo::before {
+    position: absolute;
+    top: -14px;
+    left: -14px;
+    width: 100px;
+    height: 100px;
+    border: 1px solid var(--branding-color);
+    border-radius: 50%;
+    content: "";
+}
+
+.about-photo img {
+    position: relative;
+    width: 100%;
+    height: 440px;
+    border-radius: 180px 180px 16px 16px;
+    object-fit: cover;
+}
+
+.photo-note {
+    position: absolute;
+    right: -25px;
+    bottom: 30px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: white;
+    color: var(--heading-color);
+    font-family: var(--font-heading);
+    font-size: 13px;
+    transform: rotate(-4deg);
+}
+
+.about-copy h2 {
+    margin-bottom: 24px;
+    font-size: clamp(34px, 4vw, 46px);
+}
+
+.about-copy p {
+    max-width: 570px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.about-copy .btn-tuc {
+    margin-top: 10px;
+}
+
+/* ========================================
+   AUSTRALIA
+======================================== */
+
+.australia-home {
+    padding: var(--section-space) 0;
+    background: white;
+}
+
+.australia-home-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 85px;
+}
+
+.australia-home-copy h2 {
+    margin-bottom: 25px;
+    font-size: clamp(34px, 4vw, 48px);
+}
+
+.australia-home-copy p {
+    max-width: 500px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.australia-home-copy .btn-tuc {
+    margin-top: 10px;
+}
+
+.australia-home-visual img {
+    width: 100%;
+    height: 420px;
+    border-radius: 180px 180px 16px 16px;
+    object-fit: cover;
+}
+
+.australia-home-visual p {
+    margin: 14px 0 0;
+    color: #8b7770;
+    font-family: var(--font-heading);
+    font-size: 15px;
+    font-style: italic;
+    text-align: center;
+}
+
+/* ========================================
+   EDITORIAL STORIES
+======================================== */
+
+.stories-section {
+    padding-top: 90px;
+    padding-bottom: 110px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    max-width: 650px;
+    margin: 0;
+    font-size: clamp(32px, 4vw, 46px);
+}
+
+.stories-all-link {
+    flex-shrink: 0;
+    margin-bottom: 6px;
+}
+
+.stories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.story-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.story-image {
+    display: block;
+    overflow: hidden;
+    margin-bottom: 22px;
+    border-radius: var(--radius-card);
+    background: var(--secondary-color);
+}
+
+.story-image img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.story-image:hover img {
+    transform: scale(1.04);
+}
+
+.story-category {
+    display: block;
+    margin-bottom: 12px;
+    color: #c95847;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.story-content h3 {
+    margin-bottom: 14px;
+    font-size: 26px;
+    line-height: 1.3;
+}
+
+.story-content p {
+    margin-bottom: 20px;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.story-content .text-link {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+/* ========================================
+   PODCAST
+======================================== */
+
+.podcast-home {
+    padding: 75px 0;
+    background: var(--primary-color);
+}
+
+.podcast-home-inner {
+    display: grid;
+    grid-template-columns: 0.75fr 1.25fr;
+    align-items: center;
+    gap: 90px;
+}
+
+.podcast-art {
+    max-width: 330px;
+    margin: 0 auto;
+}
+
+.podcast-art img {
+    width: 100%;
+    border-radius: 22px;
+}
+
+.podcast-copy h2 {
+    max-width: 600px;
+    margin-bottom: 22px;
+    font-size: clamp(34px, 4vw, 46px);
+}
+
+.podcast-copy p {
+    max-width: 550px;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+/* ========================================
+   CLOSING SECTION
+======================================== */
+
+.closing-section {
+    padding: 100px 20px;
+    background: white;
+    text-align: center;
+}
+
+.closing-section h2 {
+    margin-bottom: 18px;
+    font-size: clamp(38px, 5vw, 54px);
+}
+
+.closing-section p {
+    max-width: 530px;
+    margin: 0 auto 25px;
+    font-size: 14px;
+}
+
+.closing-section .btn-tuc {
+    margin-top: 5px;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.site-footer {
+    padding: 45px 20px 18px;
+    background: var(--secondary-color);
+    text-align: center;
+}
+
+.footer-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: min(var(--content-width), 92%);
+    margin: 0 auto;
+}
+
+.footer-brand {
+    margin-bottom: 4px;
+    color: var(--heading-color);
+    font-family: "Arizonia", cursive;
+    font-size: 25px;
+    line-height: 1.4;
+    text-decoration: none;
+}
+
+.footer-brand:hover {
     color: var(--branding-color);
+}
+
+.footer-tagline {
+    margin-bottom: 20px;
+    color: var(--text-color);
+    font-size: 11px;
+}
+
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
     margin-bottom: 25px;
 }
 
-.australia-next h3 {
-    font-size: 28px;
-    line-height: 1.4;
-    font-weight: 400;
-    letter-spacing: 0;
-    color: #272044;
-    margin: 0 0 30px;
-}
-
-/* =========================
-   POSTS SECTION
-========================= */
-
-    
-section.secondary {
-    background-color: white;
-    padding: 120px 100px;
-    }
-
-section h2 {
-        font-weight: 700;
-        font-size: 16px;
-        line-height: 1.5;
-        margin: 0;
-        letter-spacing: 5px;
-        color: #272044;
-        opacity: 0.3;
-        text-transform: uppercase;
-      }
-      
-section h3 {
-        font-weight: 700;
-        font-size: 40px;
-        line-height: 1.5;
-        color: #272044;
-        margin: 0;
-      }
-
-.grid-secondary{
-    display: grid;
-    grid-gap: 5%;
-}
-
-.grid-3-columns {
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    }
-
-.card-secondary {
-    background-color: white;
-    padding: 20px;
-    margin-top: 20px;
-    border: 1px solid rgb(212, 212, 212);
-    border-radius: 5px;
+.footer-socials a {
     display: flex;
-    flex-direction: column;
-    height: 100%;
-   }
-
-.img-blog {
-    width: 250px;
-    display: flex;
-    margin: 0 auto;
-    border-radius: 20px;
-    box-shadow: 2px 2px 5px rgb(172, 171, 171);
-}
-
-.card-body {
-    padding: 20px;
-    }
-
-.btn-card {
-        display: block;
-        color: white;
-        font-weight: 700;
-        font-size: 14px;
-        line-height: 21px;
-        text-align: center;
-        letter-spacing: 3px;
-        text-transform: uppercase;
-        padding: 16px;
-        background-color: #ff7661a8;
-        text-decoration: none;
-        margin-top: auto;
-      }
-
-.btn-card:hover {
-    color: white;
-    background-color: var(--branding-color);
-}
-
-
-/* =========================
-   PODCAST SECTION
-========================= */
-
-.podsec-home {
-    background-color: var(--secondary-color);
-    padding: 60px;
-}
-
-.trazando-pod {
-    width: 300px;
-    text-align: center;
-    margin: 0 0 0 150px;
-    padding: 0;
-}
-
-.about-podcast p {
-    text-align: center;
-    font-size: 20px;
-}
-
-.epi-sec {
-    text-align: center;
-    margin-top: 35px;
-}
-
-.btn-epi {
-    color: white;
-    font-weight: 700;
-    font-size: 14px;
-    text-align: center;
-    letter-spacing: 3px;
-    padding: 15px 50px;
-    margin-top: 10px;
-    background-color: #ff7661a8;
-    text-decoration: none;
-    max-width: 300px;
-    border-radius: 15px;
-}
-
-.btn-epi:hover {
-    color: white;
-    background-color: var(--branding-color);
-}
-
-.about-podcast-pic {
-    text-align: center;
-}
-
-.pod-pic {
-    width: 300px;
-    border-radius: 10px;
-}
-
-
-/* =========================
-   FOOTER SECTION
-========================= */
-
-
-.bottom-sec {
-    width: 100%;
-    padding: 20px 0px;
-    background-color: rgba(245, 178, 102, 0.117);
-    height: 70px;
-    display: flex;
-}
-
-.social-home {
-    margin: auto;
-}
-
-.bottom-sec i {
-    text-align: right;
-    margin: 0 10px;
-    color: white;
-    background:#ff7661a8;
-    padding: 10px 14px;
-    font-size: 18px;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--line-color);
     border-radius: 50%;
-    transition: all 100ms ease-in-out;
+    background: rgba(255, 255, 255, 0.65);
+    color: var(--heading-color);
+    font-size: 16px;
+    text-decoration: none;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
 }
 
-.bottom-sec i:hover {
-    color: white;
+.footer-socials a:hover,
+.footer-socials a:focus-visible {
+    border-color: var(--branding-color);
     background: var(--branding-color);
+    color: #ffffff;
+    transform: translateY(-2px);
 }
 
-
-.copyr-home {
-    padding: 10px;
-    font-size: 12px;
-    color: var(--text-color);
+.footer-copy {
+    width: 100%;
+    padding: 16px 20px 0;
+    border-top: 1px solid var(--line-color);
+    color: #8b807a;
+    font-size: 10px;
     text-align: center;
-    background-color: rgba(245, 178, 102, 0.117);
 }
 
+/* ========================================
+   TABLETS
+======================================== */
 
-
-
-
-@media (max-width: 1200px) {
-    
-    
-    .img-gal {
-        width: 200px;
-    }
-}
-
-
-
-
-
-@media (max-width: 960px) {
-
-
-/* =========================
-   CHANGE TO HERO
-========================= */
-
-    .fixed-bar {
-        padding-left: 0;
-        padding-right: 0;
+@media (max-width: 991.98px) {
+    :root {
+        --section-space: 75px;
     }
 
-    .navbar-align {
-        padding-left: 0;
-        margin-left: 0;
+    /* Navbar */
+
+    .site-header .navbar {
+        min-height: 72px;
     }
 
-
-
-
-/* =========================
-   CHANGE TO ABOUT TUC
-========================= */
-
-    .box {
-        font-size: 50px;
+    .site-header .navbar-collapse {
+        padding: 18px 0 10px;
     }
 
-    h1 {
-        font-size: 45px;
+    .site-header .navbar-nav {
+        align-items: flex-start;
+        gap: 4px;
     }
 
-
-/* =========================
-   CHANGE TO ABOUT ME
-========================= */
-
-    .about-me-desc {
-        text-align: center;
+    .site-header .nav-link {
+        padding: 8px 0;
+        font-size: 12px;
     }
 
-    .grid-primary {
-        grid-template-columns: 1fr;
+    .site-header .nav-link.active::after {
+        right: auto;
+        width: 30px;
     }
 
+    /* Homepage */
 
-/* =========================
-   CHANGE TO POSTS
-========================= */
-
-    .grid-secondary {
-        grid-template-columns: 1fr;
-        grid-gap: 32px;
+    .home-hero {
+        padding-top: 55px;
     }
 
-/* =========================
-   CHANGE TO PODCAST
-========================= */
-
-
-/* =========================
-   CHANGE TO GALERY
-========================= */
-
-    .galery {
-        margin-bottom: 60px;
-        height: 1300px;
+    .home-hero-inner {
+        gap: 35px;
     }
 
-     .grid-4-columns {
-        grid-template-columns: 2fr;
+    .hero-visual img {
+        height: 360px;
     }
 
-    .img-gal {
-        width: 170px;
+    .hero-sticker {
+        right: -5px;
+        width: 95px;
+        height: 95px;
+        font-size: 13px;
     }
 
-/* =========================
-   CHANGE TO FOOTER
-========================= */
-
-
-
-    .bottom-sec {
-            text-align: center;
-            margin-top: 0;
-            background-color: rgba(245, 178, 102, 0.117);
-            height: 0;
-            width: 100%;
-            padding: 0;
-            display: block;
-            bottom: 0;
-        }
-
-
-    .social-home{
-        display: none;
-    }
-
-    
-    .copyr-home p {
-        padding-left: 0;
-        padding-top: 25px;
-    }
-
-
-
-    }
-
-
-
-
-
-    @media (max-width: 750px) {
-
-    /* =========================
-    CHANGE TO AUSTRALIA
-    ========================= */
-
-    .australia-section {
-        padding: 75px 6%;
-    }
-
-    .australia-intro {
-        grid-template-columns: 1fr;
+    .intro-section,
+    .about-inner,
+    .australia-home-inner,
+    .podcast-home-inner {
         gap: 45px;
     }
 
-    .australia-story h2 {
-        font-size: 32px;
+    .about-photo img {
+        height: 380px;
     }
 
-    .australia-next {
-        border-left: none;
-        border-top: 1px solid #e8e3dc;
-        padding: 35px 0 0;
+    .australia-home-visual img {
+        height: 360px;
     }
 
-    .australia-next h3 {
-        font-size: 25px;
+    .stories-grid {
+        gap: 20px;
     }
-    
-        /* =========================
-    CHANGE TO ABOUT ME
-    ========================= */
 
-
-        section.primary {
-            padding: 30px 50px;
-        }
-
-        .about-me-desc {
-            text-align: center;
-            padding: 0;
-        }
-
-        .btn-home-sec {
-            margin-left: 10%;
-        }
-
-        .grid-2-columns {
-            grid-template-columns: 1fr;
-        }
-
-        .front-pic {
-            width: 150px;
-        }
-
-
-    /* =========================
-    CHANGE TO POSTS
-    ========================= */
-
-        section.secondary {
-            padding: 50px 30px;
-        }
-
-        .img-blog {
-            display: none;
-        }
-
-    /* =========================
-    CHANGE TO PODCAST
-    ========================= */
-        
-        section.podsec-home {
-            padding: 10px 0 40px 0 ;
-        }
-
-        .about-podcast {
-            margin: 0;
-        }
-
-        .trazando-pod {
-            width: 250px;
-            margin: 0 0 0 100px;
-        }
-
-        .about-podcast p {
-            margin: 0;
-            padding: 0 20px;
-            font-size: 18px;
-        }
-
-        .pod-pic {
-            width: 200px;
-        }
-
-    
-    
-    /* =========================
-    CHANGE TO FOOTER
-    ========================= */
-
-        .bottom-sec {
-            text-align: center;
-            margin-top: 20px;
-            background-color: rgba(245, 178, 102, 0.117);
-            height: 20px;
-            width: 100%;
-            padding: 0;
-            display: block;
-            bottom: 0;
-        }
-
-        .copyr-home p {
-            padding-left: 0;
-            padding-top: 0;
-        }
-
-
+    .story-content h3 {
+        font-size: 23px;
     }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 767.98px) {
+    :root {
+        --section-space: 58px;
+    }
+
+    body {
+        font-size: 15px;
+    }
+
+    /* Navbar */
+
+    .site-header .navbar {
+        min-height: 62px;
+        padding: 8px 0;
+    }
+
+    .site-logo {
+        margin-right: 12px;
+    }
+
+    .site-logo .logo-desktop {
+        display: none;
+    }
+
+    .site-logo .logo-mobile {
+        display: block;
+    }
+
+    .site-header .navbar-toggler {
+        margin-left: auto;
+    }
+
+    .site-header .navbar-collapse {
+        padding: 10px 0 0;
+    }
+
+    .site-header .navbar-nav {
+        align-items: stretch;
+        gap: 0;
+        width: 100%;
+    }
+
+    .site-header .nav-link {
+        padding: 10px 4px;
+        font-size: 13px;
+    }
+
+    .site-header .nav-link.active::after {
+        bottom: 4px;
+    }
+
+    /* Hero */
+
+    .home-hero {
+        padding: 40px 0 20px;
+    }
+
+    .home-hero-inner {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        width: 88%;
+    }
+
+    .hero-copy {
+        padding: 0;
+    }
+
+    .eyebrow {
+        margin-bottom: 14px;
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .hero-copy h1 {
+        margin-bottom: 18px;
+        font-size: clamp(43px, 11vw, 60px);
+        letter-spacing: -1px;
+    }
+
+    .hero-intro {
+        font-size: 14px;
+    }
+
+    .hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .hero-actions .btn-tuc {
+        width: 100%;
+    }
+
+    .hero-note {
+        font-size: 14px;
+    }
+
+    .hero-visual {
+        width: 92%;
+        margin: 0 auto;
+    }
+
+    .hero-visual img {
+        height: 340px;
+    }
+
+    .hero-visual::before {
+        width: 90px;
+        height: 90px;
+    }
+
+    .hero-sticker {
+        right: -18px;
+        bottom: 20px;
+        width: 90px;
+        height: 90px;
+        font-size: 12px;
+    }
+
+    .hero-bottom-line {
+        flex-direction: column;
+        gap: 6px;
+        width: 88%;
+        margin-top: 30px;
+        font-size: 10px;
+    }
+
+    /* Content sections */
+
+    .intro-section,
+    .about-inner,
+    .australia-home-inner,
+    .podcast-home-inner {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .intro-section {
+        padding-top: var(--section-space);
+        padding-bottom: var(--section-space);
+    }
+
+    .intro-heading h2,
+    .about-copy h2,
+    .australia-home-copy h2,
+    .section-heading h2,
+    .podcast-copy h2 {
+        font-size: 34px;
+    }
+
+    .intro-copy p,
+    .about-copy p,
+    .australia-home-copy p,
+    .podcast-copy p {
+        font-size: 13px;
+    }
+
+    .about-section {
+        padding: 55px 0;
+    }
+
+    .about-photo {
+        width: 82%;
+        max-width: 310px;
+        margin-bottom: 15px;
+    }
+
+    .about-photo img {
+        height: 350px;
+    }
+
+    .photo-note {
+        right: -15px;
+        font-size: 11px;
+    }
+
+    .australia-home-visual img {
+        height: 320px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 28px;
+    }
+
+    .stories-grid {
+        grid-template-columns: 1fr;
+        gap: 38px;
+    }
+
+    .story-image {
+        margin-bottom: 18px;
+    }
+
+    .story-image img {
+        aspect-ratio: 5 / 4;
+    }
+
+    .story-content h3 {
+        font-size: 26px;
+    }
+
+    .story-content p {
+        font-size: 13px;
+    }
+
+    .podcast-home {
+        padding: 55px 0;
+    }
+
+    .podcast-art {
+        width: 70%;
+        max-width: 260px;
+    }
+
+    .podcast-copy {
+        text-align: left;
+    }
+
+    .closing-section {
+        padding: 70px 24px;
+    }
+
+    .closing-section h2 {
+        font-size: 40px;
+    }
+
+    /* Footer */
+
+    .site-footer {
+        padding: 38px 20px 16px;
+    }
+
+    .footer-brand {
+        font-size: 23px;
+    }
+
+    .footer-copy {
+        padding: 14px 10px 0;
+        font-size: 9px;
+    }
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}

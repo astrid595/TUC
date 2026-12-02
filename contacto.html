@@ -2,96 +2,137 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Arizonia&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css">
     <script src="https://kit.fontawesome.com/ab9e640b9f.js" crossorigin="anonymous"></script>
+    <title>Contacto | Trazando un Camino</title>
     <link rel="stylesheet" href="style/styleContact.css">
-    <title>Trazando Un Camino</title>
-    <link rel="icon" href="media/logo.png" type="image/icon type">
 </head>
 <body>
-    
 
-  <div class="fixed-bar">
-    <nav class="navbar navbar-expand-lg navbar-light">
-      <div class="container">
-          <a href="https://www.trazandouncamino.com">
-            <img src="media/name.JPG" alt="TUC-logo-name" loading="lazy" class="logo d-none d-md-block">
-            <img src="media/logo.png" alt="TUC-logo" loading="lazy"class="logo d-block d-md-none">
-          </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse navbar-align " id="navbarNavDropdown">
-          
-            <ul class="navbar-nav">
-              <li class="nav-item">
-                <a class="nav-link" href="/">Inicio</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link " href="blog.html">Blog</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link " href="https://open.spotify.com/show/21eguq9j9ihajmRmVfHLV2" target="_blank">Podcast</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="galeria.html">Galería</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link active" href="contacto.html">Contacto</a>
-              </li>
-              <hr class="d-md-none text-black-50">
-            </ul>
-          
-        </div>
-      </div>
-    </nav>
-  </div>
+        <!-- =========================
+         HEADER / NAVEGACIÓN
+    ========================== -->
 
-  <div class="main">
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container editorial-container">
 
-    <div class="title">
-        <h1>CONTACTO</h1>
-    </div>
+                <!-- Logo -->
+                <a class="navbar-brand site-logo" href="index.html" aria-label="Trazando un Camino, inicio"  >
+                    <img class="logo-desktop" src="media/name.JPG" alt="Trazando un Camino" >
+                    <img class="logo-mobile" src="media/logo.png" alt="">
+                </a>
 
-    
-    
-    <div class="card grid conct-grid">
-        <div class="left">
-            <div class="text-center">
-                <h1>Hablemos |</h1>
+                <!-- Botón del menú móvil -->
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#siteNavigation"
+                    aria-controls="siteNavigation"
+                    aria-expanded="false"
+                    aria-label="Abrir menú de navegación"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Enlaces de navegación -->
+                <div class="collapse navbar-collapse" id="siteNavigation">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html"> Inicio </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="australia.html"> Australia </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html"> Blog </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="https://open.spotify.com/show/21eguq9j9ihajmRmVfHLV2" target="_blank" rel="noopener noreferrer" > Podcast </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="posts-blog/aboutme.html"> Sobre mí </a>
+                        </li>
+                    </ul>
+                </div>
             </div>
+        </nav>
+    </header>
+
+<main class="contact-page">
+
+    <!-- ENCABEZADO -->
+    <section class="contact-hero">
+        <p class="section-eyebrow">TRAZANDO UN CAMINO · CONTACTO</p>
+
+        <h1>Hablemos de caminos.</h1>
+
+        <h2>Este espacio también es para ti.</h2>
+    </section>
+
+
+    <!-- MENSAJE Y CORREO -->
+    <section class="contact-content">
+
+        <div class="contact-message">
+            
+            <p>
+                Si algo de lo que leíste o escuchaste resonó contigo,
+                si tienes una pregunta, una idea o una experiencia
+                que te gustaría compartir, me encantará leerte.
+            </p>
+
+            <p>
+                No necesitas tener una gran historia.
+                A veces basta con querer conversar.
+            </p>
         </div>
 
-        <div class="right">
-          <p><em>Si algo de lo que leíste o escuchaste resonó contigo, 
-            este espacio también es para ti. </em></p>
-          <p><em> No necesitas tener una gran historia.  
-            A veces basta con una pregunta, una idea o una sensación.</em></p>
+
+        <div class="contact-email">
+            <p class="email-label">ESCRÍBEME A</p>
+
+            <a href="mailto:info.trazandocamino@gmail.com"
+               class="email-link">
+                info.trazandocamino@gmail.com
+            </a>
+
+            <p class="email-note">
+                Leo con calma y respondo en cuanto puedo. 🤍
+            </p>
         </div>
-    </div>
 
 
+        <div class="contact-closing">
+            <p>Todos tenemos algo que contar.</p>
+            <a href="/" class="back-home">
+                Volver a explorar TUC →
+            </a>
+        </div>
+
+    </section>
+
+</main>
 
 
-    <div class="other-cont">
-        <div>
-        <p>Escribeme a:</p>
-        <p class="mail-text">info@trazandouncamino.com</p>
-        <p class="text-disc">
-            Leo con calma y respondo en cuanto puedo 🤍
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="copyr-home">
+        <p>
+            © 2026 Trazando un camino |
+            Todos los derechos reservados.
         </p>
-        </div>
     </div>
-
-
-<footer>
-  <div class="copyr-home">
-      <p>© 2026 Trazando un camino | Todos los derechos reservados.</p>
-  </div>
 </footer>
-</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>

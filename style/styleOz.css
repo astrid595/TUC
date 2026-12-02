@@ -23,24 +23,79 @@
   
 }
 
-.fixed-bar {
-    font-size: 15px;
-    padding-left: 20%;
+/* 3. Navegación compartida */
+
+.site-header {
+  position: relative;
+  z-index: 100;
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
 }
 
-.logo {
-    max-height: 40px;
+.site-header .navbar {
+  min-height: 82px;
+  padding-block: 14px;
 }
 
-
-.navbar-align {
-    text-align: right;
-    padding-left: 50%;
+.site-header .navbar > .editorial-container {
+  display: flex;
+  align-items: center;
 }
 
-.active {
-    color: var(--branding-color) !important;
+.site-logo {
+  display: flex;
+  align-items: center;
+  margin-right: 28px;
+  padding: 0;
 }
+
+.site-logo img {
+  width: auto;
+  max-height: 42px;
+  object-fit: contain;
+}
+
+.site-logo .logo-mobile {
+  display: none;
+}
+
+.site-header .navbar-nav {
+  align-items: center;
+  gap: 22px;
+}
+
+.site-header .nav-link {
+  padding: 8px 0;
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+}
+
+.site-header .nav-link:hover,
+.site-header .nav-link.active {
+  color: var(--brand-dark);
+}
+
+.site-header .nav-link.active {
+  position: relative;
+}
+
+.site-header .nav-link.active::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: var(--branding-color);
+  content: "";
+}
+
+.site-header .navbar-toggler {
+  border-color: var(--line);
+  box-shadow: none;
+}
+
 
 html {
   scroll-behavior: smooth;
@@ -782,7 +837,22 @@ p {
    RESPONSIVE — TABLETS
 ========================================= */
 
-@media (max-width: 991px) { 
+@media (max-width: 991.98px) { 
+
+  .site-header .navbar {
+    min-height: 72px;
+  }
+
+  .site-header .navbar-nav {
+    align-items: flex-start;
+    gap: 4px;
+    padding: 18px 0 10px;
+  }
+
+  .site-header .nav-link.active::after {
+    right: auto;
+    width: 30px;
+  }
     /* General sections */ 
     
 
@@ -819,13 +889,26 @@ p {
 }
 
 
+@media (max-width: 767.98px) {
+
+  .site-logo .logo-desktop {
+    display: none;
+  }
+
+  .site-logo .logo-mobile {
+    display: block;
+    max-height: 40px;
+    max-width: 45px;
+  }
+}
+
+
 /* =========================================
    RESPONSIVE — MOBILE
 ========================================= */
 
  @media (max-width: 576px) {
       
-    
     /* General sections */ 
     
     .aus-section { 
