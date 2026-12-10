@@ -219,6 +219,34 @@ p {
     color: var(--ink);
 }
 
+/* Estilo general de las flechas */
+.arrow-icon {
+    width: 14px;
+    height: 14px;
+    margin-left: 7px;
+    flex-shrink: 0;
+    color: var(--branding-color);
+    transition: transform 200ms ease;
+}
+
+/* Flecha diagonal hacia arriba */
+.arrow-up {
+    transform: translate(0, 0);
+}
+
+a:hover .arrow-up {
+    transform: translate(2px, -2px);
+}
+
+/* Flecha diagonal hacia abajo */
+.arrow-down {
+    transform: translate(0, 0);
+}
+
+a:hover .arrow-down {
+    transform: translate(2px, 2px);
+}
+
 .hero-image {
     position: relative;
     margin-top: 45px;
@@ -269,16 +297,12 @@ p {
 }
 
 .topic-links a {
+    display: inline-flex;
+    align-items: center;
     color: var(--ink);
     font-family: var(--font-serif);
     font-size: 17px;
     transition: color 200ms ease;
-}
-
-.topic-links a span {
-    color: var(--branding-color);
-    font-family: var(--font-sans);
-    font-size: 12px;
 }
 
 .topic-links a:hover {

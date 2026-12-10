@@ -91,6 +91,18 @@ a {
     text-transform: uppercase;
 }
 
+.btn-arrow {
+    width: 14px;
+    height: 14px;
+    margin-left: 8px;
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+}
+
+.btn-tuc:hover .btn-arrow {
+    transform: translate(2px, -2px);
+}
+
 /* ========================================
    NAVBAR
 ======================================== */
